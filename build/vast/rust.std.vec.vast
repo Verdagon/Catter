@@ -1,0 +1,286 @@
+{"__type": "Package", 
+  "packageCoordinate": {"__type": "PackageCoordinate", "project": "rust", "packageSteps": ["std", "vec"]},  "interfaces": [],
+  "structs": [],
+  "functions": [
+    {"__type": "Function", 
+      "prototype": {"__type": "Prototype", 
+        "name": {"__type": "Name", 
+          "localName": "capacity(Vec<i32>)",          "packageCoordinate": {"__type": "PackageCoordinate", "project": "rust", "packageSteps": ["std", "vec"]},
+          "shortenedName": "Vec<i32>.capacity(Vec<i32>)"
+},        "params": [
+          {"__type": "Ref", 
+            "ownership": {"__type": "MutableShare"},            "location": {"__type": "Inline"},
+            "kind": {"__type": "Opaque", 
+              "structId": {"__type": "Name", 
+                "localName": "Vec<i32>",                "packageCoordinate": {"__type": "PackageCoordinate", "project": "rust", "packageSteps": ["std", "vec"]},
+                "shortenedName": "Vec<i32>"
+},              "structSimpleId": {"__type": "Id", 
+                "steps": [
+                  {"__type": "IdStep", "name": "rust", "templateArgs": []},                  {"__type": "IdStep", "name": "std", "templateArgs": []},
+                  {"__type": "IdStep", "name": "vec", "templateArgs": []},
+                  {"__type": "IdStep", 
+                    "name": "Vec",                    "templateArgs": [{"__type": "Id", "steps": [{"__type": "IdStep", "name": "i32", "templateArgs": []}]}]
+}
+]}
+}
+}],
+        "return": {"__type": "Ref", 
+          "ownership": {"__type": "MutableShare"},          "location": {"__type": "Inline"},
+          "kind": {"__type": "Int", "bits": 64}
+}
+},      "block": {"__type": "Return", 
+        "sourceExpr": {"__type": "ExternCall", 
+          "function": {"__type": "Prototype", 
+            "name": {"__type": "Name", 
+              "localName": "capacity",              "packageCoordinate": {"__type": "PackageCoordinate", "project": "rust", "packageSteps": ["std", "vec"]},
+              "shortenedName": "Vec<i32>.capacity"
+},            "params": [
+              {"__type": "Ref", 
+                "ownership": {"__type": "MutableShare"},                "location": {"__type": "Inline"},
+                "kind": {"__type": "Opaque", 
+                  "structId": {"__type": "Name", 
+                    "localName": "Vec<i32>",                    "packageCoordinate": {"__type": "PackageCoordinate", "project": "rust", "packageSteps": ["std", "vec"]},
+                    "shortenedName": "Vec<i32>"
+},                  "structSimpleId": {"__type": "Id", 
+                    "steps": [
+                      {"__type": "IdStep", "name": "rust", "templateArgs": []},                      {"__type": "IdStep", "name": "std", "templateArgs": []},
+                      {"__type": "IdStep", "name": "vec", "templateArgs": []},
+                      {"__type": "IdStep", 
+                        "name": "Vec",                        "templateArgs": [{"__type": "Id", "steps": [{"__type": "IdStep", "name": "i32", "templateArgs": []}]}]
+}
+]}
+}
+}],
+            "return": {"__type": "Ref", 
+              "ownership": {"__type": "MutableShare"},              "location": {"__type": "Inline"},
+              "kind": {"__type": "Int", "bits": 64}
+}
+},          "argExprs": [
+            {"__type": "Argument", 
+              "resultType": {"__type": "Ref", 
+                "ownership": {"__type": "MutableShare"},                "location": {"__type": "Inline"},
+                "kind": {"__type": "Opaque", 
+                  "structId": {"__type": "Name", 
+                    "localName": "Vec<i32>",                    "packageCoordinate": {"__type": "PackageCoordinate", "project": "rust", "packageSteps": ["std", "vec"]},
+                    "shortenedName": "Vec<i32>"
+},                  "structSimpleId": {"__type": "Id", 
+                    "steps": [
+                      {"__type": "IdStep", "name": "rust", "templateArgs": []},                      {"__type": "IdStep", "name": "std", "templateArgs": []},
+                      {"__type": "IdStep", "name": "vec", "templateArgs": []},
+                      {"__type": "IdStep", 
+                        "name": "Vec",                        "templateArgs": [{"__type": "Id", "steps": [{"__type": "IdStep", "name": "i32", "templateArgs": []}]}]
+}
+]}
+}
+},              "argumentIndex": 0
+}],
+          "argTypes": [
+            {"__type": "Ref", 
+              "ownership": {"__type": "MutableShare"},              "location": {"__type": "Inline"},
+              "kind": {"__type": "Opaque", 
+                "structId": {"__type": "Name", 
+                  "localName": "Vec<i32>",                  "packageCoordinate": {"__type": "PackageCoordinate", "project": "rust", "packageSteps": ["std", "vec"]},
+                  "shortenedName": "Vec<i32>"
+},                "structSimpleId": {"__type": "Id", 
+                  "steps": [
+                    {"__type": "IdStep", "name": "rust", "templateArgs": []},                    {"__type": "IdStep", "name": "std", "templateArgs": []},
+                    {"__type": "IdStep", "name": "vec", "templateArgs": []},
+                    {"__type": "IdStep", 
+                      "name": "Vec",                      "templateArgs": [{"__type": "Id", "steps": [{"__type": "IdStep", "name": "i32", "templateArgs": []}]}]
+}
+]}
+}
+}]
+},        "sourceType": {"__type": "Ref", 
+          "ownership": {"__type": "MutableShare"},          "location": {"__type": "Inline"},
+          "kind": {"__type": "Int", "bits": 64}
+}
+}
+},    {"__type": "Function", 
+      "prototype": {"__type": "Prototype", 
+        "name": {"__type": "Name", 
+          "localName": "with_capacity(i64)",          "packageCoordinate": {"__type": "PackageCoordinate", "project": "rust", "packageSteps": ["std", "vec"]},
+          "shortenedName": "Vec<i32>.with_capacity(i64)"
+},        "params": [
+          {"__type": "Ref", 
+            "ownership": {"__type": "MutableShare"},            "location": {"__type": "Inline"},
+            "kind": {"__type": "Int", "bits": 64}
+}],
+        "return": {"__type": "Ref", 
+          "ownership": {"__type": "MutableShare"},          "location": {"__type": "Inline"},
+          "kind": {"__type": "Opaque", 
+            "structId": {"__type": "Name", 
+              "localName": "Vec<i32>",              "packageCoordinate": {"__type": "PackageCoordinate", "project": "rust", "packageSteps": ["std", "vec"]},
+              "shortenedName": "Vec<i32>"
+},            "structSimpleId": {"__type": "Id", 
+              "steps": [
+                {"__type": "IdStep", "name": "rust", "templateArgs": []},                {"__type": "IdStep", "name": "std", "templateArgs": []},
+                {"__type": "IdStep", "name": "vec", "templateArgs": []},
+                {"__type": "IdStep", 
+                  "name": "Vec",                  "templateArgs": [{"__type": "Id", "steps": [{"__type": "IdStep", "name": "i32", "templateArgs": []}]}]
+}
+]}
+}
+}
+},      "block": {"__type": "Return", 
+        "sourceExpr": {"__type": "ExternCall", 
+          "function": {"__type": "Prototype", 
+            "name": {"__type": "Name", 
+              "localName": "with_capacity",              "packageCoordinate": {"__type": "PackageCoordinate", "project": "rust", "packageSteps": ["std", "vec"]},
+              "shortenedName": "Vec<i32>.with_capacity"
+},            "params": [
+              {"__type": "Ref", 
+                "ownership": {"__type": "MutableShare"},                "location": {"__type": "Inline"},
+                "kind": {"__type": "Int", "bits": 64}
+}],
+            "return": {"__type": "Ref", 
+              "ownership": {"__type": "MutableShare"},              "location": {"__type": "Inline"},
+              "kind": {"__type": "Opaque", 
+                "structId": {"__type": "Name", 
+                  "localName": "Vec<i32>",                  "packageCoordinate": {"__type": "PackageCoordinate", "project": "rust", "packageSteps": ["std", "vec"]},
+                  "shortenedName": "Vec<i32>"
+},                "structSimpleId": {"__type": "Id", 
+                  "steps": [
+                    {"__type": "IdStep", "name": "rust", "templateArgs": []},                    {"__type": "IdStep", "name": "std", "templateArgs": []},
+                    {"__type": "IdStep", "name": "vec", "templateArgs": []},
+                    {"__type": "IdStep", 
+                      "name": "Vec",                      "templateArgs": [{"__type": "Id", "steps": [{"__type": "IdStep", "name": "i32", "templateArgs": []}]}]
+}
+]}
+}
+}
+},          "argExprs": [
+            {"__type": "Argument", 
+              "resultType": {"__type": "Ref", 
+                "ownership": {"__type": "MutableShare"},                "location": {"__type": "Inline"},
+                "kind": {"__type": "Int", "bits": 64}
+},              "argumentIndex": 0
+}],
+          "argTypes": [
+            {"__type": "Ref", 
+              "ownership": {"__type": "MutableShare"},              "location": {"__type": "Inline"},
+              "kind": {"__type": "Int", "bits": 64}
+}]
+},        "sourceType": {"__type": "Ref", 
+          "ownership": {"__type": "MutableShare"},          "location": {"__type": "Inline"},
+          "kind": {"__type": "Opaque", 
+            "structId": {"__type": "Name", 
+              "localName": "Vec<i32>",              "packageCoordinate": {"__type": "PackageCoordinate", "project": "rust", "packageSteps": ["std", "vec"]},
+              "shortenedName": "Vec<i32>"
+},            "structSimpleId": {"__type": "Id", 
+              "steps": [
+                {"__type": "IdStep", "name": "rust", "templateArgs": []},                {"__type": "IdStep", "name": "std", "templateArgs": []},
+                {"__type": "IdStep", "name": "vec", "templateArgs": []},
+                {"__type": "IdStep", 
+                  "name": "Vec",                  "templateArgs": [{"__type": "Id", "steps": [{"__type": "IdStep", "name": "i32", "templateArgs": []}]}]
+}
+]}
+}
+}
+}
+}
+],
+  "staticSizedArrays": [],
+  "runtimeSizedArrays": [],
+  "exportNameToFunction": [],
+  "exportNameToKind": [],
+  "prototypeToExtern": [
+    {"__type": "ExternFunction", 
+      "mangledName": "",      "id": {"__type": "Id", 
+        "steps": [
+          {"__type": "IdStep", "name": "rust", "templateArgs": []},          {"__type": "IdStep", "name": "std", "templateArgs": []},
+          {"__type": "IdStep", "name": "vec", "templateArgs": []},
+          {"__type": "IdStep", 
+            "name": "Vec",            "templateArgs": [{"__type": "Id", "steps": [{"__type": "IdStep", "name": "i32", "templateArgs": []}]}]
+},
+          {"__type": "IdStep", "name": "with_capacity", "templateArgs": []}
+]},
+      "prototype": {"__type": "Prototype", 
+        "name": {"__type": "Name", 
+          "localName": "with_capacity",          "packageCoordinate": {"__type": "PackageCoordinate", "project": "rust", "packageSteps": ["std", "vec"]},
+          "shortenedName": "Vec<i32>.with_capacity"
+},        "params": [
+          {"__type": "Ref", 
+            "ownership": {"__type": "MutableShare"},            "location": {"__type": "Inline"},
+            "kind": {"__type": "Int", "bits": 64}
+}],
+        "return": {"__type": "Ref", 
+          "ownership": {"__type": "MutableShare"},          "location": {"__type": "Inline"},
+          "kind": {"__type": "Opaque", 
+            "structId": {"__type": "Name", 
+              "localName": "Vec<i32>",              "packageCoordinate": {"__type": "PackageCoordinate", "project": "rust", "packageSteps": ["std", "vec"]},
+              "shortenedName": "Vec<i32>"
+},            "structSimpleId": {"__type": "Id", 
+              "steps": [
+                {"__type": "IdStep", "name": "rust", "templateArgs": []},                {"__type": "IdStep", "name": "std", "templateArgs": []},
+                {"__type": "IdStep", "name": "vec", "templateArgs": []},
+                {"__type": "IdStep", 
+                  "name": "Vec",                  "templateArgs": [{"__type": "Id", "steps": [{"__type": "IdStep", "name": "i32", "templateArgs": []}]}]
+}
+]}
+}
+}
+}
+},    {"__type": "ExternFunction", 
+      "mangledName": "",      "id": {"__type": "Id", 
+        "steps": [
+          {"__type": "IdStep", "name": "rust", "templateArgs": []},          {"__type": "IdStep", "name": "std", "templateArgs": []},
+          {"__type": "IdStep", "name": "vec", "templateArgs": []},
+          {"__type": "IdStep", 
+            "name": "Vec",            "templateArgs": [{"__type": "Id", "steps": [{"__type": "IdStep", "name": "i32", "templateArgs": []}]}]
+},
+          {"__type": "IdStep", "name": "capacity", "templateArgs": []}
+]},
+      "prototype": {"__type": "Prototype", 
+        "name": {"__type": "Name", 
+          "localName": "capacity",          "packageCoordinate": {"__type": "PackageCoordinate", "project": "rust", "packageSteps": ["std", "vec"]},
+          "shortenedName": "Vec<i32>.capacity"
+},        "params": [
+          {"__type": "Ref", 
+            "ownership": {"__type": "MutableShare"},            "location": {"__type": "Inline"},
+            "kind": {"__type": "Opaque", 
+              "structId": {"__type": "Name", 
+                "localName": "Vec<i32>",                "packageCoordinate": {"__type": "PackageCoordinate", "project": "rust", "packageSteps": ["std", "vec"]},
+                "shortenedName": "Vec<i32>"
+},              "structSimpleId": {"__type": "Id", 
+                "steps": [
+                  {"__type": "IdStep", "name": "rust", "templateArgs": []},                  {"__type": "IdStep", "name": "std", "templateArgs": []},
+                  {"__type": "IdStep", "name": "vec", "templateArgs": []},
+                  {"__type": "IdStep", 
+                    "name": "Vec",                    "templateArgs": [{"__type": "Id", "steps": [{"__type": "IdStep", "name": "i32", "templateArgs": []}]}]
+}
+]}
+}
+}],
+        "return": {"__type": "Ref", 
+          "ownership": {"__type": "MutableShare"},          "location": {"__type": "Inline"},
+          "kind": {"__type": "Int", "bits": 64}
+}
+}
+}
+],
+  "kindToExtern": [
+    {"__type": "ExternKind", 
+      "mangledName": "",      "id": {"__type": "Id", 
+        "steps": [
+          {"__type": "IdStep", "name": "rust", "templateArgs": []},          {"__type": "IdStep", "name": "std", "templateArgs": []},
+          {"__type": "IdStep", "name": "vec", "templateArgs": []},
+          {"__type": "IdStep", 
+            "name": "Vec",            "templateArgs": [{"__type": "Id", "steps": [{"__type": "IdStep", "name": "i32", "templateArgs": []}]}]
+}
+]},
+      "kind": {"__type": "Opaque", 
+        "structId": {"__type": "Name", 
+          "localName": "Vec<i32>",          "packageCoordinate": {"__type": "PackageCoordinate", "project": "rust", "packageSteps": ["std", "vec"]},
+          "shortenedName": "Vec<i32>"
+},        "structSimpleId": {"__type": "Id", 
+          "steps": [
+            {"__type": "IdStep", "name": "rust", "templateArgs": []},            {"__type": "IdStep", "name": "std", "templateArgs": []},
+            {"__type": "IdStep", "name": "vec", "templateArgs": []},
+            {"__type": "IdStep", 
+              "name": "Vec",              "templateArgs": [{"__type": "Id", "steps": [{"__type": "IdStep", "name": "i32", "templateArgs": []}]}]
+}
+]}
+}
+}]
+}

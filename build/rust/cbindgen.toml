@@ -1,0 +1,12 @@
+include_guard = "EXAMPLE_PROJECT_H"
+include_version = true
+language = "C"
+cpp_compat = true
+
+header = """
+#define VALIGN(n) __attribute__ ((aligned(n)))
+#include <stdalign.h>
+"""
+
+[layout]
+aligned_n = "VALIGN"

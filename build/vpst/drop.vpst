@@ -1,0 +1,561 @@
+{"__type": "File", 
+  "fileCoord": {"__type": "FileCoordinate", 
+    "packageCoord": {"__type": "PackageCoordinate", "module": "", "packages": []},    "filepath": "drop.vale"
+},  "commentsRanges": [{"__type": "Range", "begin": 190, "end": 262}],
+  "denizens": [
+    {"__type": "Function", 
+      "range": {"__type": "Range", "begin": 1, "end": 20},      "header": {"__type": "FunctionHeader", 
+        "range": {"__type": "Range", "begin": 1, "end": 18},        "name": {"__type": "Some", 
+          "value": {"__type": "Name", "range": {"__type": "Range", "begin": 6, "end": 10}, "name": "drop"}},
+        "attributes": [],
+        "maybeUserSpecifiedIdentifyingRunes": {"__type": "None"},
+        "templateRules": {"__type": "None"},
+        "params": {"__type": "Some", 
+          "value": {"__type": "Params", 
+            "range": {"__type": "Range", "begin": 10, "end": 17},            "params": [
+              {"__type": "Parameter", 
+                "range": {"__type": "Range", "begin": 11, "end": 16},                "selfBorrow": {"__type": "None"},
+                "maybePreChecked": {"__type": "None"},
+                "virtuality": {"__type": "None"},
+                "pattern": {"__type": "Some", 
+                  "value": {"__type": "Pattern", 
+                    "range": {"__type": "Range", "begin": 11, "end": 16},                    "capture": {"__type": "Some", 
+                      "value": {"__type": "DestinationLocal", 
+                        "name": {"__type": "LocalNameDeclaration", 
+                          "name": {"__type": "Name", "range": {"__type": "Range", "begin": 11, "end": 12}, "name": "x"}},                        "mutate": {"__type": "None"}
+}},
+                    "templex": {"__type": "Some", 
+                      "value": {"__type": "NameOrRuneT", 
+                        "rune": {"__type": "Name", "range": {"__type": "Range", "begin": 13, "end": 16}, "name": "int"}}},
+                    "destructure": {"__type": "None"}
+}}
+}]
+}},
+        "return": {"__type": "FunctionReturn", 
+          "range": {"__type": "Range", "begin": 18, "end": 18},          "retType": {"__type": "None"}
+}
+},
+      "body": {"__type": "Some", 
+        "value": {"__type": "Block", 
+          "range": {"__type": "Range", "begin": 18, "end": 20},          "maybePure": {"__type": "None"},
+          "maybeDefaultRegion": {"__type": "None"},
+          "inner": {"__type": "Void", "range": {"__type": "Range", "begin": 19, "end": 19}}
+}}
+},    {"__type": "Function", 
+      "range": {"__type": "Range", "begin": 21, "end": 41},      "header": {"__type": "FunctionHeader", 
+        "range": {"__type": "Range", "begin": 21, "end": 39},        "name": {"__type": "Some", 
+          "value": {"__type": "Name", "range": {"__type": "Range", "begin": 26, "end": 30}, "name": "drop"}},
+        "attributes": [],
+        "maybeUserSpecifiedIdentifyingRunes": {"__type": "None"},
+        "templateRules": {"__type": "None"},
+        "params": {"__type": "Some", 
+          "value": {"__type": "Params", 
+            "range": {"__type": "Range", "begin": 30, "end": 38},            "params": [
+              {"__type": "Parameter", 
+                "range": {"__type": "Range", "begin": 31, "end": 37},                "selfBorrow": {"__type": "None"},
+                "maybePreChecked": {"__type": "None"},
+                "virtuality": {"__type": "None"},
+                "pattern": {"__type": "Some", 
+                  "value": {"__type": "Pattern", 
+                    "range": {"__type": "Range", "begin": 31, "end": 37},                    "capture": {"__type": "Some", 
+                      "value": {"__type": "DestinationLocal", 
+                        "name": {"__type": "LocalNameDeclaration", 
+                          "name": {"__type": "Name", "range": {"__type": "Range", "begin": 31, "end": 32}, "name": "x"}},                        "mutate": {"__type": "None"}
+}},
+                    "templex": {"__type": "Some", 
+                      "value": {"__type": "NameOrRuneT", 
+                        "rune": {"__type": "Name", "range": {"__type": "Range", "begin": 33, "end": 37}, "name": "bool"}}},
+                    "destructure": {"__type": "None"}
+}}
+}]
+}},
+        "return": {"__type": "FunctionReturn", 
+          "range": {"__type": "Range", "begin": 39, "end": 39},          "retType": {"__type": "None"}
+}
+},
+      "body": {"__type": "Some", 
+        "value": {"__type": "Block", 
+          "range": {"__type": "Range", "begin": 39, "end": 41},          "maybePure": {"__type": "None"},
+          "maybeDefaultRegion": {"__type": "None"},
+          "inner": {"__type": "Void", "range": {"__type": "Range", "begin": 40, "end": 40}}
+}}
+},
+    {"__type": "Function", 
+      "range": {"__type": "Range", "begin": 42, "end": 63},      "header": {"__type": "FunctionHeader", 
+        "range": {"__type": "Range", "begin": 42, "end": 61},        "name": {"__type": "Some", 
+          "value": {"__type": "Name", "range": {"__type": "Range", "begin": 47, "end": 51}, "name": "drop"}},
+        "attributes": [],
+        "maybeUserSpecifiedIdentifyingRunes": {"__type": "None"},
+        "templateRules": {"__type": "None"},
+        "params": {"__type": "Some", 
+          "value": {"__type": "Params", 
+            "range": {"__type": "Range", "begin": 51, "end": 60},            "params": [
+              {"__type": "Parameter", 
+                "range": {"__type": "Range", "begin": 52, "end": 59},                "selfBorrow": {"__type": "None"},
+                "maybePreChecked": {"__type": "None"},
+                "virtuality": {"__type": "None"},
+                "pattern": {"__type": "Some", 
+                  "value": {"__type": "Pattern", 
+                    "range": {"__type": "Range", "begin": 52, "end": 59},                    "capture": {"__type": "Some", 
+                      "value": {"__type": "DestinationLocal", 
+                        "name": {"__type": "LocalNameDeclaration", 
+                          "name": {"__type": "Name", "range": {"__type": "Range", "begin": 52, "end": 53}, "name": "x"}},                        "mutate": {"__type": "None"}
+}},
+                    "templex": {"__type": "Some", 
+                      "value": {"__type": "NameOrRuneT", 
+                        "rune": {"__type": "Name", "range": {"__type": "Range", "begin": 54, "end": 59}, "name": "float"}}},
+                    "destructure": {"__type": "None"}
+}}
+}]
+}},
+        "return": {"__type": "FunctionReturn", 
+          "range": {"__type": "Range", "begin": 61, "end": 61},          "retType": {"__type": "None"}
+}
+},
+      "body": {"__type": "Some", 
+        "value": {"__type": "Block", 
+          "range": {"__type": "Range", "begin": 61, "end": 63},          "maybePure": {"__type": "None"},
+          "maybeDefaultRegion": {"__type": "None"},
+          "inner": {"__type": "Void", "range": {"__type": "Range", "begin": 62, "end": 62}}
+}}
+},
+    {"__type": "Function", 
+      "range": {"__type": "Range", "begin": 64, "end": 84},      "header": {"__type": "FunctionHeader", 
+        "range": {"__type": "Range", "begin": 64, "end": 82},        "name": {"__type": "Some", 
+          "value": {"__type": "Name", "range": {"__type": "Range", "begin": 69, "end": 73}, "name": "drop"}},
+        "attributes": [],
+        "maybeUserSpecifiedIdentifyingRunes": {"__type": "None"},
+        "templateRules": {"__type": "None"},
+        "params": {"__type": "Some", 
+          "value": {"__type": "Params", 
+            "range": {"__type": "Range", "begin": 73, "end": 81},            "params": [
+              {"__type": "Parameter", 
+                "range": {"__type": "Range", "begin": 74, "end": 80},                "selfBorrow": {"__type": "None"},
+                "maybePreChecked": {"__type": "None"},
+                "virtuality": {"__type": "None"},
+                "pattern": {"__type": "Some", 
+                  "value": {"__type": "Pattern", 
+                    "range": {"__type": "Range", "begin": 74, "end": 80},                    "capture": {"__type": "Some", 
+                      "value": {"__type": "DestinationLocal", 
+                        "name": {"__type": "LocalNameDeclaration", 
+                          "name": {"__type": "Name", "range": {"__type": "Range", "begin": 74, "end": 75}, "name": "x"}},                        "mutate": {"__type": "None"}
+}},
+                    "templex": {"__type": "Some", 
+                      "value": {"__type": "NameOrRuneT", 
+                        "rune": {"__type": "Name", "range": {"__type": "Range", "begin": 76, "end": 80}, "name": "void"}}},
+                    "destructure": {"__type": "None"}
+}}
+}]
+}},
+        "return": {"__type": "FunctionReturn", 
+          "range": {"__type": "Range", "begin": 82, "end": 82},          "retType": {"__type": "None"}
+}
+},
+      "body": {"__type": "Some", 
+        "value": {"__type": "Block", 
+          "range": {"__type": "Range", "begin": 82, "end": 84},          "maybePure": {"__type": "None"},
+          "maybeDefaultRegion": {"__type": "None"},
+          "inner": {"__type": "Void", "range": {"__type": "Range", "begin": 83, "end": 83}}
+}}
+},
+    {"__type": "Function", 
+      "range": {"__type": "Range", "begin": 85, "end": 104},      "header": {"__type": "FunctionHeader", 
+        "range": {"__type": "Range", "begin": 85, "end": 102},        "name": {"__type": "Some", 
+          "value": {"__type": "Name", "range": {"__type": "Range", "begin": 90, "end": 94}, "name": "drop"}},
+        "attributes": [],
+        "maybeUserSpecifiedIdentifyingRunes": {"__type": "None"},
+        "templateRules": {"__type": "None"},
+        "params": {"__type": "Some", 
+          "value": {"__type": "Params", 
+            "range": {"__type": "Range", "begin": 94, "end": 101},            "params": [
+              {"__type": "Parameter", 
+                "range": {"__type": "Range", "begin": 95, "end": 100},                "selfBorrow": {"__type": "None"},
+                "maybePreChecked": {"__type": "None"},
+                "virtuality": {"__type": "None"},
+                "pattern": {"__type": "Some", 
+                  "value": {"__type": "Pattern", 
+                    "range": {"__type": "Range", "begin": 95, "end": 100},                    "capture": {"__type": "Some", 
+                      "value": {"__type": "DestinationLocal", 
+                        "name": {"__type": "LocalNameDeclaration", 
+                          "name": {"__type": "Name", "range": {"__type": "Range", "begin": 95, "end": 96}, "name": "x"}},                        "mutate": {"__type": "None"}
+}},
+                    "templex": {"__type": "Some", 
+                      "value": {"__type": "NameOrRuneT", 
+                        "rune": {"__type": "Name", "range": {"__type": "Range", "begin": 97, "end": 100}, "name": "i64"}}},
+                    "destructure": {"__type": "None"}
+}}
+}]
+}},
+        "return": {"__type": "FunctionReturn", 
+          "range": {"__type": "Range", "begin": 102, "end": 102},          "retType": {"__type": "None"}
+}
+},
+      "body": {"__type": "Some", 
+        "value": {"__type": "Block", 
+          "range": {"__type": "Range", "begin": 102, "end": 104},          "maybePure": {"__type": "None"},
+          "maybeDefaultRegion": {"__type": "None"},
+          "inner": {"__type": "Void", "range": {"__type": "Range", "begin": 103, "end": 103}}
+}}
+},
+    {"__type": "Function", 
+      "range": {"__type": "Range", "begin": 105, "end": 124},      "header": {"__type": "FunctionHeader", 
+        "range": {"__type": "Range", "begin": 105, "end": 122},        "name": {"__type": "Some", 
+          "value": {"__type": "Name", "range": {"__type": "Range", "begin": 110, "end": 114}, "name": "drop"}},
+        "attributes": [],
+        "maybeUserSpecifiedIdentifyingRunes": {"__type": "None"},
+        "templateRules": {"__type": "None"},
+        "params": {"__type": "Some", 
+          "value": {"__type": "Params", 
+            "range": {"__type": "Range", "begin": 114, "end": 121},            "params": [
+              {"__type": "Parameter", 
+                "range": {"__type": "Range", "begin": 115, "end": 120},                "selfBorrow": {"__type": "None"},
+                "maybePreChecked": {"__type": "None"},
+                "virtuality": {"__type": "None"},
+                "pattern": {"__type": "Some", 
+                  "value": {"__type": "Pattern", 
+                    "range": {"__type": "Range", "begin": 115, "end": 120},                    "capture": {"__type": "Some", 
+                      "value": {"__type": "DestinationLocal", 
+                        "name": {"__type": "LocalNameDeclaration", 
+                          "name": {"__type": "Name", "range": {"__type": "Range", "begin": 115, "end": 116}, "name": "x"}},                        "mutate": {"__type": "None"}
+}},
+                    "templex": {"__type": "Some", 
+                      "value": {"__type": "NameOrRuneT", 
+                        "rune": {"__type": "Name", "range": {"__type": "Range", "begin": 117, "end": 120}, "name": "str"}}},
+                    "destructure": {"__type": "None"}
+}}
+}]
+}},
+        "return": {"__type": "FunctionReturn", 
+          "range": {"__type": "Range", "begin": 122, "end": 122},          "retType": {"__type": "None"}
+}
+},
+      "body": {"__type": "Some", 
+        "value": {"__type": "Block", 
+          "range": {"__type": "Range", "begin": 122, "end": 124},          "maybePure": {"__type": "None"},
+          "maybeDefaultRegion": {"__type": "None"},
+          "inner": {"__type": "Void", "range": {"__type": "Range", "begin": 123, "end": 123}}
+}}
+},
+    {"__type": "Function", 
+      "range": {"__type": "Range", "begin": 126, "end": 188},      "header": {"__type": "FunctionHeader", 
+        "range": {"__type": "Range", "begin": 126, "end": 175},        "name": {"__type": "Some", 
+          "value": {"__type": "Name", "range": {"__type": "Range", "begin": 131, "end": 135}, "name": "drop"}},
+        "attributes": [],
+        "maybeUserSpecifiedIdentifyingRunes": {"__type": "Some", 
+          "value": {"__type": "IdentifyingRunes", 
+            "range": {"__type": "Range", "begin": 135, "end": 138},            "identifyingRunes": [
+              {"__type": "IdentifyingRune", 
+                "range": {"__type": "Range", "begin": 136, "end": 137},                "name": {"__type": "Name", "range": {"__type": "Range", "begin": 136, "end": 137}, "name": "T"},
+                "maybeType": {"__type": "None"},
+                "maybeCoordRegion": {"__type": "None"},
+                "attributes": [],
+                "maybeDefault": {"__type": "None"}
+}]
+}},
+        "templateRules": {"__type": "Some", 
+          "value": {"__type": "TemplateRules", 
+            "range": {"__type": "Range", "begin": 152, "end": 175},            "rules": [
+              {"__type": "TemplexPR", 
+                "templex": {"__type": "PrototypeT", 
+                  "range": {"__type": "Range", "begin": 158, "end": 174},                  "name": {"__type": "Name", "range": {"__type": "Range", "begin": 163, "end": 167}, "name": "drop"},
+                  "paramsRange": {"__type": "Range", "begin": 167, "end": 170},
+                  "params": [
+                    {"__type": "NameOrRuneT", 
+                      "rune": {"__type": "Name", "range": {"__type": "Range", "begin": 168, "end": 169}, "name": "T"}}],
+                  "returnType": {"__type": "NameOrRuneT", 
+                    "rune": {"__type": "Name", "range": {"__type": "Range", "begin": 170, "end": 174}, "name": "void"}}
+}}]
+}},
+        "params": {"__type": "Some", 
+          "value": {"__type": "Params", 
+            "range": {"__type": "Range", "begin": 138, "end": 151},            "params": [
+              {"__type": "Parameter", 
+                "range": {"__type": "Range", "begin": 139, "end": 145},                "selfBorrow": {"__type": "None"},
+                "maybePreChecked": {"__type": "None"},
+                "virtuality": {"__type": "None"},
+                "pattern": {"__type": "Some", 
+                  "value": {"__type": "Pattern", 
+                    "range": {"__type": "Range", "begin": 139, "end": 145},                    "capture": {"__type": "Some", 
+                      "value": {"__type": "DestinationLocal", 
+                        "name": {"__type": "LocalNameDeclaration", 
+                          "name": {"__type": "Name", "range": {"__type": "Range", "begin": 139, "end": 140}, "name": "v"}},                        "mutate": {"__type": "None"}
+}},
+                    "templex": {"__type": "Some", 
+                      "value": {"__type": "NameOrRuneT", 
+                        "rune": {"__type": "Name", "range": {"__type": "Range", "begin": 141, "end": 145}, "name": "void"}}},
+                    "destructure": {"__type": "None"}
+}}
+},              {"__type": "Parameter", 
+                "range": {"__type": "Range", "begin": 147, "end": 150},                "selfBorrow": {"__type": "None"},
+                "maybePreChecked": {"__type": "None"},
+                "virtuality": {"__type": "None"},
+                "pattern": {"__type": "Some", 
+                  "value": {"__type": "Pattern", 
+                    "range": {"__type": "Range", "begin": 147, "end": 150},                    "capture": {"__type": "Some", 
+                      "value": {"__type": "DestinationLocal", 
+                        "name": {"__type": "LocalNameDeclaration", 
+                          "name": {"__type": "Name", "range": {"__type": "Range", "begin": 147, "end": 148}, "name": "x"}},                        "mutate": {"__type": "None"}
+}},
+                    "templex": {"__type": "Some", 
+                      "value": {"__type": "NameOrRuneT", 
+                        "rune": {"__type": "Name", "range": {"__type": "Range", "begin": 149, "end": 150}, "name": "T"}}},
+                    "destructure": {"__type": "None"}
+}}
+}
+]
+}},
+        "return": {"__type": "FunctionReturn", 
+          "range": {"__type": "Range", "begin": 152, "end": 175},          "retType": {"__type": "None"}
+}
+},
+      "body": {"__type": "Some", 
+        "value": {"__type": "Block", 
+          "range": {"__type": "Range", "begin": 175, "end": 188},          "maybePure": {"__type": "None"},
+          "maybeDefaultRegion": {"__type": "None"},
+          "inner": {"__type": "FunctionCall", 
+            "range": {"__type": "Range", "begin": 179, "end": 186},            "operatorRange": {"__type": "Range", "begin": 183, "end": 186},
+            "callableExpr": {"__type": "Lookup", 
+              "name": {"__type": "LookupName", 
+                "name": {"__type": "Name", "range": {"__type": "Range", "begin": 179, "end": 183}, "name": "drop"}},              "templateArgs": {"__type": "None"}
+},
+            "argExprs": [
+              {"__type": "Lookup", 
+                "name": {"__type": "LookupName", 
+                  "name": {"__type": "Name", "range": {"__type": "Range", "begin": 184, "end": 185}, "name": "x"}},                "templateArgs": {"__type": "None"}
+}]
+}
+}}
+},
+    {"__type": "Function", 
+      "range": {"__type": "Range", "begin": 263, "end": 314},      "header": {"__type": "FunctionHeader", 
+        "range": {"__type": "Range", "begin": 263, "end": 311},        "name": {"__type": "Some", 
+          "value": {"__type": "Name", "range": {"__type": "Range", "begin": 268, "end": 272}, "name": "drop"}},
+        "attributes": [],
+        "maybeUserSpecifiedIdentifyingRunes": {"__type": "Some", 
+          "value": {"__type": "IdentifyingRunes", 
+            "range": {"__type": "Range", "begin": 272, "end": 275},            "identifyingRunes": [
+              {"__type": "IdentifyingRune", 
+                "range": {"__type": "Range", "begin": 273, "end": 274},                "name": {"__type": "Name", "range": {"__type": "Range", "begin": 273, "end": 274}, "name": "T"},
+                "maybeType": {"__type": "None"},
+                "maybeCoordRegion": {"__type": "None"},
+                "attributes": [],
+                "maybeDefault": {"__type": "None"}
+}]
+}},
+        "templateRules": {"__type": "Some", 
+          "value": {"__type": "TemplateRules", 
+            "range": {"__type": "Range", "begin": 283, "end": 311},            "rules": [
+              {"__type": "EqualsPR", 
+                "range": {"__type": "Range", "begin": 289, "end": 310},                "left": {"__type": "TemplexPR", 
+                  "templex": {"__type": "NameOrRuneT", 
+                    "rune": {"__type": "Name", "range": {"__type": "Range", "begin": 289, "end": 290}, "name": "T"}}},
+                "right": {"__type": "ComponentsPR", 
+                  "range": {"__type": "Range", "begin": 293, "end": 310},                  "container": {"__type": "CoordTypePR"},
+                  "components": [
+                    {"__type": "TemplexPR", "templex": {"__type": "AnonymousRuneT", "range": {"__type": "Range", "begin": 297, "end": 298}}},                    {"__type": "ComponentsPR", 
+                      "range": {"__type": "Range", "begin": 300, "end": 309},                      "container": {"__type": "KindTypePR"},
+                      "components": [
+                        {"__type": "TemplexPR", 
+                          "templex": {"__type": "MutabilityT", 
+                            "range": {"__type": "Range", "begin": 305, "end": 308},                            "mutability": {"__type": "Mutable"}
+}}]
+}
+]
+}
+}]
+}},
+        "params": {"__type": "Some", 
+          "value": {"__type": "Params", 
+            "range": {"__type": "Range", "begin": 275, "end": 282},            "params": [
+              {"__type": "Parameter", 
+                "range": {"__type": "Range", "begin": 276, "end": 281},                "selfBorrow": {"__type": "None"},
+                "maybePreChecked": {"__type": "None"},
+                "virtuality": {"__type": "None"},
+                "pattern": {"__type": "Some", 
+                  "value": {"__type": "Pattern", 
+                    "range": {"__type": "Range", "begin": 276, "end": 281},                    "capture": {"__type": "Some", 
+                      "value": {"__type": "DestinationLocal", 
+                        "name": {"__type": "LocalNameDeclaration", 
+                          "name": {"__type": "Name", "range": {"__type": "Range", "begin": 276, "end": 277}, "name": "x"}},                        "mutate": {"__type": "None"}
+}},
+                    "templex": {"__type": "Some", 
+                      "value": {"__type": "InterpretedT", 
+                        "range": {"__type": "Range", "begin": 278, "end": 281},                        "maybeOwnership": {"__type": "Some", 
+                          "value": {"__type": "OwnershipT", 
+                            "range": {"__type": "Range", "begin": 278, "end": 280},                            "ownership": {"__type": "Weak"}
+}},
+                        "maybeRegion": {"__type": "None"},
+                        "inner": {"__type": "NameOrRuneT", 
+                          "rune": {"__type": "Name", "range": {"__type": "Range", "begin": 280, "end": 281}, "name": "T"}}
+}},
+                    "destructure": {"__type": "None"}
+}}
+}]
+}},
+        "return": {"__type": "FunctionReturn", 
+          "range": {"__type": "Range", "begin": 283, "end": 311},          "retType": {"__type": "None"}
+}
+},
+      "body": {"__type": "Some", 
+        "value": {"__type": "Block", 
+          "range": {"__type": "Range", "begin": 311, "end": 314},          "maybePure": {"__type": "None"},
+          "maybeDefaultRegion": {"__type": "None"},
+          "inner": {"__type": "Void", "range": {"__type": "Range", "begin": 313, "end": 313}}
+}}
+},
+    {"__type": "Function", 
+      "range": {"__type": "Range", "begin": 315, "end": 365},      "header": {"__type": "FunctionHeader", 
+        "range": {"__type": "Range", "begin": 315, "end": 362},        "name": {"__type": "Some", 
+          "value": {"__type": "Name", "range": {"__type": "Range", "begin": 320, "end": 324}, "name": "drop"}},
+        "attributes": [],
+        "maybeUserSpecifiedIdentifyingRunes": {"__type": "Some", 
+          "value": {"__type": "IdentifyingRunes", 
+            "range": {"__type": "Range", "begin": 324, "end": 327},            "identifyingRunes": [
+              {"__type": "IdentifyingRune", 
+                "range": {"__type": "Range", "begin": 325, "end": 326},                "name": {"__type": "Name", "range": {"__type": "Range", "begin": 325, "end": 326}, "name": "T"},
+                "maybeType": {"__type": "None"},
+                "maybeCoordRegion": {"__type": "None"},
+                "attributes": [],
+                "maybeDefault": {"__type": "None"}
+}]
+}},
+        "templateRules": {"__type": "Some", 
+          "value": {"__type": "TemplateRules", 
+            "range": {"__type": "Range", "begin": 334, "end": 362},            "rules": [
+              {"__type": "EqualsPR", 
+                "range": {"__type": "Range", "begin": 340, "end": 361},                "left": {"__type": "TemplexPR", 
+                  "templex": {"__type": "NameOrRuneT", 
+                    "rune": {"__type": "Name", "range": {"__type": "Range", "begin": 340, "end": 341}, "name": "T"}}},
+                "right": {"__type": "ComponentsPR", 
+                  "range": {"__type": "Range", "begin": 344, "end": 361},                  "container": {"__type": "CoordTypePR"},
+                  "components": [
+                    {"__type": "TemplexPR", "templex": {"__type": "AnonymousRuneT", "range": {"__type": "Range", "begin": 348, "end": 349}}},                    {"__type": "ComponentsPR", 
+                      "range": {"__type": "Range", "begin": 351, "end": 360},                      "container": {"__type": "KindTypePR"},
+                      "components": [
+                        {"__type": "TemplexPR", 
+                          "templex": {"__type": "MutabilityT", 
+                            "range": {"__type": "Range", "begin": 356, "end": 359},                            "mutability": {"__type": "Mutable"}
+}}]
+}
+]
+}
+}]
+}},
+        "params": {"__type": "Some", 
+          "value": {"__type": "Params", 
+            "range": {"__type": "Range", "begin": 327, "end": 333},            "params": [
+              {"__type": "Parameter", 
+                "range": {"__type": "Range", "begin": 328, "end": 332},                "selfBorrow": {"__type": "None"},
+                "maybePreChecked": {"__type": "None"},
+                "virtuality": {"__type": "None"},
+                "pattern": {"__type": "Some", 
+                  "value": {"__type": "Pattern", 
+                    "range": {"__type": "Range", "begin": 328, "end": 332},                    "capture": {"__type": "Some", 
+                      "value": {"__type": "DestinationLocal", 
+                        "name": {"__type": "LocalNameDeclaration", 
+                          "name": {"__type": "Name", "range": {"__type": "Range", "begin": 328, "end": 329}, "name": "x"}},                        "mutate": {"__type": "None"}
+}},
+                    "templex": {"__type": "Some", 
+                      "value": {"__type": "InterpretedT", 
+                        "range": {"__type": "Range", "begin": 330, "end": 332},                        "maybeOwnership": {"__type": "Some", 
+                          "value": {"__type": "OwnershipT", 
+                            "range": {"__type": "Range", "begin": 330, "end": 331},                            "ownership": {"__type": "Borrow"}
+}},
+                        "maybeRegion": {"__type": "None"},
+                        "inner": {"__type": "NameOrRuneT", 
+                          "rune": {"__type": "Name", "range": {"__type": "Range", "begin": 331, "end": 332}, "name": "T"}}
+}},
+                    "destructure": {"__type": "None"}
+}}
+}]
+}},
+        "return": {"__type": "FunctionReturn", 
+          "range": {"__type": "Range", "begin": 334, "end": 362},          "retType": {"__type": "None"}
+}
+},
+      "body": {"__type": "Some", 
+        "value": {"__type": "Block", 
+          "range": {"__type": "Range", "begin": 362, "end": 365},          "maybePure": {"__type": "None"},
+          "maybeDefaultRegion": {"__type": "None"},
+          "inner": {"__type": "Void", "range": {"__type": "Range", "begin": 364, "end": 364}}
+}}
+},
+    {"__type": "Function", 
+      "range": {"__type": "Range", "begin": 366, "end": 417},      "header": {"__type": "FunctionHeader", 
+        "range": {"__type": "Range", "begin": 366, "end": 414},        "name": {"__type": "Some", 
+          "value": {"__type": "Name", "range": {"__type": "Range", "begin": 371, "end": 375}, "name": "drop"}},
+        "attributes": [],
+        "maybeUserSpecifiedIdentifyingRunes": {"__type": "Some", 
+          "value": {"__type": "IdentifyingRunes", 
+            "range": {"__type": "Range", "begin": 375, "end": 378},            "identifyingRunes": [
+              {"__type": "IdentifyingRune", 
+                "range": {"__type": "Range", "begin": 376, "end": 377},                "name": {"__type": "Name", "range": {"__type": "Range", "begin": 376, "end": 377}, "name": "T"},
+                "maybeType": {"__type": "None"},
+                "maybeCoordRegion": {"__type": "None"},
+                "attributes": [],
+                "maybeDefault": {"__type": "None"}
+}]
+}},
+        "templateRules": {"__type": "Some", 
+          "value": {"__type": "TemplateRules", 
+            "range": {"__type": "Range", "begin": 386, "end": 414},            "rules": [
+              {"__type": "EqualsPR", 
+                "range": {"__type": "Range", "begin": 392, "end": 413},                "left": {"__type": "TemplexPR", 
+                  "templex": {"__type": "NameOrRuneT", 
+                    "rune": {"__type": "Name", "range": {"__type": "Range", "begin": 392, "end": 393}, "name": "T"}}},
+                "right": {"__type": "ComponentsPR", 
+                  "range": {"__type": "Range", "begin": 396, "end": 413},                  "container": {"__type": "CoordTypePR"},
+                  "components": [
+                    {"__type": "TemplexPR", "templex": {"__type": "AnonymousRuneT", "range": {"__type": "Range", "begin": 400, "end": 401}}},                    {"__type": "ComponentsPR", 
+                      "range": {"__type": "Range", "begin": 403, "end": 412},                      "container": {"__type": "KindTypePR"},
+                      "components": [
+                        {"__type": "TemplexPR", 
+                          "templex": {"__type": "MutabilityT", 
+                            "range": {"__type": "Range", "begin": 408, "end": 411},                            "mutability": {"__type": "Mutable"}
+}}]
+}
+]
+}
+}]
+}},
+        "params": {"__type": "Some", 
+          "value": {"__type": "Params", 
+            "range": {"__type": "Range", "begin": 378, "end": 385},            "params": [
+              {"__type": "Parameter", 
+                "range": {"__type": "Range", "begin": 379, "end": 384},                "selfBorrow": {"__type": "None"},
+                "maybePreChecked": {"__type": "None"},
+                "virtuality": {"__type": "None"},
+                "pattern": {"__type": "Some", 
+                  "value": {"__type": "Pattern", 
+                    "range": {"__type": "Range", "begin": 379, "end": 384},                    "capture": {"__type": "Some", 
+                      "value": {"__type": "DestinationLocal", 
+                        "name": {"__type": "LocalNameDeclaration", 
+                          "name": {"__type": "Name", "range": {"__type": "Range", "begin": 379, "end": 380}, "name": "x"}},                        "mutate": {"__type": "None"}
+}},
+                    "templex": {"__type": "Some", 
+                      "value": {"__type": "InterpretedT", 
+                        "range": {"__type": "Range", "begin": 381, "end": 384},                        "maybeOwnership": {"__type": "Some", 
+                          "value": {"__type": "OwnershipT", 
+                            "range": {"__type": "Range", "begin": 381, "end": 383},                            "ownership": {"__type": "Weak"}
+}},
+                        "maybeRegion": {"__type": "None"},
+                        "inner": {"__type": "NameOrRuneT", 
+                          "rune": {"__type": "Name", "range": {"__type": "Range", "begin": 383, "end": 384}, "name": "T"}}
+}},
+                    "destructure": {"__type": "None"}
+}}
+}]
+}},
+        "return": {"__type": "FunctionReturn", 
+          "range": {"__type": "Range", "begin": 386, "end": 414},          "retType": {"__type": "None"}
+}
+},
+      "body": {"__type": "Some", 
+        "value": {"__type": "Block", 
+          "range": {"__type": "Range", "begin": 414, "end": 417},          "maybePure": {"__type": "None"},
+          "maybeDefaultRegion": {"__type": "None"},
+          "inner": {"__type": "Void", "range": {"__type": "Range", "begin": 416, "end": 416}}
+}}
+}
+]
+}

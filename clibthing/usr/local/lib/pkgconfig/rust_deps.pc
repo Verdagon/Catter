@@ -1,0 +1,11 @@
+prefix=/usr/local
+exec_prefix=${prefix}
+libdir=${prefix}/lib
+includedir=${prefix}/include
+
+Name: rust_deps
+Description: 
+Version: 0.1.0
+Libs: -L${libdir} -lexample-project  -lSystem -lc -lm
+Cflags: -I${includedir}
+Libs.private:  -lSystem -lc -lm

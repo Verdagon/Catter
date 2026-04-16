@@ -1,0 +1,77 @@
+#!DeriveStructConstructor extern struct Option<T> imm {
+  // Skipping (self) method is_some: Method generics unsupported
+  // Skipping (self) method is_some_and: Method generics unsupported
+  // Skipping (self) method is_none: Method generics unsupported
+  // Skipping (self) method as_ref: Method generics unsupported
+  // Skipping (self) method as_mut: Method generics unsupported
+  // Skipping (self) method as_pin_ref: Method generics unsupported
+  // Skipping (self) method as_pin_mut: Method generics unsupported
+  // Skipping (self) method as_slice: Encountered slice type
+  // Skipping (self) method as_mut_slice: Encountered slice type
+  // Skipping (self) method expect: Method generics unsupported
+  // Skipping (self) method unwrap: Method generics unsupported
+  extern func unwrap_or(self Option<T>, default T) T;
+  // Skipping (self) method unwrap_or_else: Method generics unsupported
+  extern func unwrap_or_default(self Option<T>) T;
+  // Skipping (self) method unwrap_unchecked: Method generics unsupported
+  // Skipping (self) method map: Method generics unsupported
+  // Skipping (self) method inspect: Method generics unsupported
+  // Skipping (self) method map_or: Method generics unsupported
+  // Skipping (self) method map_or_else: Method generics unsupported
+  // Skipping (self) method ok_or: Method generics unsupported
+  // Skipping (self) method ok_or_else: Method generics unsupported
+  // Skipping (self) method as_deref: Encountered QualifiedPath
+  // Skipping (self) method as_deref_mut: Encountered QualifiedPath
+  // Skipping (self) method iter: Method generics unsupported
+  // Skipping (self) method iter_mut: Encountered lifetime generic arg
+  // Skipping (self) method and: Method generics unsupported
+  // Skipping (self) method and_then: Method generics unsupported
+  // Skipping (self) method filter: Method generics unsupported
+  extern func or(self Option<T>, optb Option<T>) Option<T>;
+  // Skipping (self) method or_else: Method generics unsupported
+  extern func xor(self Option<T>, optb Option<T>) Option<T>;
+  extern func insert(self &Option<T>, value T) &T;
+  extern func get_or_insert(self &Option<T>, value T) &T;
+  extern func get_or_insert_default(self &Option<T>) &T;
+  // Skipping (self) method get_or_insert_with: Method generics unsupported
+  // Skipping (self) method take: Method generics unsupported
+  // Skipping (self) method take_if: Method generics unsupported
+  // Skipping (self) method replace: Method generics unsupported
+  // Skipping (self) method zip: Method generics unsupported
+  // Skipping (self) method zip_with: Method generics unsupported
+  // Skipping  impl: Encountered generic arg tuple
+  // Skipping  impl: Encountered generic arg borrow ref
+  // Skipping  impl: Encountered generic arg borrow ref
+  // Skipping  impl: Encountered generic arg nested ResolvedPath Result
+  // Skipping  impl: Encountered generic arg nested ResolvedPath Option
+  // Skipping Borrow impl: Blanket impls unsupported
+  // Skipping Into impl: Blanket impls unsupported
+  // Skipping From impl: Blanket impls unsupported
+  // Skipping From impl: Blanket impls unsupported
+  // Skipping BorrowMut impl: Blanket impls unsupported
+  // Skipping TryInto impl: Blanket impls unsupported
+  // Skipping TryFrom impl: Blanket impls unsupported
+  // Skipping Any impl: Blanket impls unsupported
+  // Skipping IntoIterator impl: Impl for borrowed struct unsupported
+  // Skipping IntoIterator impl: Impl for borrowed struct unsupported
+  // Skipping PartialOrd method partial_cmp: Didn't contain whitelisted type: Ordering
+  // Skipping IntoIterator method into_iter: Method is overloaded
+  // Skipping FromResidual method from_residual: Method is overloaded
+  // Skipping From impl: Encountered generic arg borrow ref
+  // Skipping Hash method hash: Method generics unsupported
+  // Skipping Product impl: Impl has more args than used in struct
+  // Skipping From method from: Method is overloaded
+  extern func clone(self &Option<T>) Option<T>;
+  extern func clone_from(self &Option<T>, source &Option<T>);
+  // Skipping Debug method fmt: Encountered lifetime generic arg
+  // Skipping From impl: Encountered generic arg borrow ref
+  extern func eq(self &Option<T>, other &Option<T>) bool;
+  extern func default() Option<T>;
+  // Skipping FromIterator impl: Impl has more args than used in struct
+  // Skipping Residual impl: Encountered generic arg nested ResolvedPath convert::Infallible
+  // Skipping FromResidual method from_residual: Method is overloaded
+  // Skipping Sum impl: Impl has more args than used in struct
+  // Skipping Ord method cmp: Didn't contain whitelisted type: Ordering
+  // Skipping Try method from_output: Encountered QualifiedPath
+  // Skipping Try method branch: Encountered QualifiedPath
+}

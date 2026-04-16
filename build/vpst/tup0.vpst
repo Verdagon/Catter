@@ -1,0 +1,16 @@
+{"__type": "File", 
+  "fileCoord": {"__type": "FileCoordinate", 
+    "packageCoord": {"__type": "PackageCoordinate", "module": "", "packages": []},    "filepath": "tup0.vale"
+},  "commentsRanges": [],
+  "denizens": [
+    {"__type": "Struct", 
+      "range": {"__type": "Range", "begin": 1, "end": 17},      "name": {"__type": "Name", "range": {"__type": "Range", "begin": 8, "end": 12}, "name": "Tup0"},
+      "attributes": [],
+      "mutability": {"__type": "None"},
+      "identifyingRunes": {"__type": "None"},
+      "templateRules": {"__type": "None"},
+      "maybeDefaultRegion": {"__type": "None"},
+      "bodyRange": {"__type": "Range", "begin": 1, "end": 17},
+      "members": {"__type": "StructMembers", "range": {"__type": "Range", "begin": 15, "end": 15}, "members": []}
+}]
+}

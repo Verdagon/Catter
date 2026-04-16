@@ -1,0 +1,6 @@
+
+#!DeriveStructConstructor
+extern struct Vec<T> imm {
+  extern func with_capacity(capacity i64) Vec<T>;
+  extern func capacity(self Vec<T>) i64;
+}

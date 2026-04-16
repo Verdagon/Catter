@@ -1,0 +1,131 @@
+{"__type": "Package", 
+  "packageCoordinate": {"__type": "PackageCoordinate", "project": "stdlib", "packageSteps": []},  "interfaces": [],
+  "structs": [],
+  "functions": [
+    {"__type": "Function", 
+      "prototype": {"__type": "Prototype", 
+        "name": {"__type": "Name", 
+          "localName": "println(str)",          "packageCoordinate": {"__type": "PackageCoordinate", "project": "stdlib", "packageSteps": []},
+          "shortenedName": "println(str)"
+},        "params": [
+          {"__type": "Ref", "ownership": {"__type": "MutableShare"}, "location": {"__type": "Yonder"}, "kind": {"__type": "Str"}}],
+        "return": {"__type": "Ref", 
+          "ownership": {"__type": "MutableShare"},          "location": {"__type": "Inline"},
+          "kind": {"__type": "Void"}
+}
+},      "block": {"__type": "Block", 
+        "innerExpr": {"__type": "Return", 
+          "sourceExpr": {"__type": "Consecutor", 
+            "exprs": [
+              {"__type": "Stackify", 
+                "sourceExpr": {"__type": "Argument", 
+                  "resultType": {"__type": "Ref", 
+                    "ownership": {"__type": "MutableShare"},                    "location": {"__type": "Yonder"},
+                    "kind": {"__type": "Str"}
+},                  "argumentIndex": 0
+},                "local": {"__type": "Local", 
+                  "id": {"__type": "VariableId", 
+                    "number": 1,                    "height": 1,
+                    "optName": {"__type": "Some", 
+                      "value": {"__type": "Name", 
+                        "localName": "s",                        "packageCoordinate": {"__type": "PackageCoordinate", "project": "stdlib", "packageSteps": []},
+                        "shortenedName": "println(str).s"
+}}
+},                  "variability": {"__type": "Final"},
+                  "type": {"__type": "Ref", 
+                    "ownership": {"__type": "MutableShare"},                    "location": {"__type": "Yonder"},
+                    "kind": {"__type": "Str"}
+}
+},
+                "knownLive": false,
+                "optName": {"__type": "Some", 
+                  "value": {"__type": "Name", 
+                    "localName": "s",                    "packageCoordinate": {"__type": "PackageCoordinate", "project": "stdlib", "packageSteps": []},
+                    "shortenedName": "println(str).s"
+}}
+},              {"__type": "Call", 
+                "function": {"__type": "Prototype", 
+                  "name": {"__type": "Name", 
+                    "localName": "print(str)",                    "packageCoordinate": {"__type": "PackageCoordinate", "project": "__vale", "packageSteps": []},
+                    "shortenedName": "print(str)"
+},                  "params": [
+                    {"__type": "Ref", "ownership": {"__type": "MutableShare"}, "location": {"__type": "Yonder"}, "kind": {"__type": "Str"}}],
+                  "return": {"__type": "Ref", 
+                    "ownership": {"__type": "MutableShare"},                    "location": {"__type": "Inline"},
+                    "kind": {"__type": "Void"}
+}
+},                "argExprs": [
+                  {"__type": "Call", 
+                    "function": {"__type": "Prototype", 
+                      "name": {"__type": "Name", 
+                        "localName": "+(str,str)",                        "packageCoordinate": {"__type": "PackageCoordinate", "project": "__vale", "packageSteps": []},
+                        "shortenedName": "+(str,str)"
+},                      "params": [
+                        {"__type": "Ref", "ownership": {"__type": "MutableShare"}, "location": {"__type": "Yonder"}, "kind": {"__type": "Str"}},                        {"__type": "Ref", "ownership": {"__type": "MutableShare"}, "location": {"__type": "Yonder"}, "kind": {"__type": "Str"}}
+],
+                      "return": {"__type": "Ref", 
+                        "ownership": {"__type": "MutableShare"},                        "location": {"__type": "Yonder"},
+                        "kind": {"__type": "Str"}
+}
+},                    "argExprs": [
+                      {"__type": "LocalLoad", 
+                        "local": {"__type": "Local", 
+                          "id": {"__type": "VariableId", 
+                            "number": 1,                            "height": 1,
+                            "optName": {"__type": "Some", 
+                              "value": {"__type": "Name", 
+                                "localName": "s",                                "packageCoordinate": {"__type": "PackageCoordinate", "project": "stdlib", "packageSteps": []},
+                                "shortenedName": "println(str).s"
+}}
+},                          "variability": {"__type": "Final"},
+                          "type": {"__type": "Ref", 
+                            "ownership": {"__type": "MutableShare"},                            "location": {"__type": "Yonder"},
+                            "kind": {"__type": "Str"}
+}
+},                        "targetOwnership": {"__type": "MutableShare"},
+                        "localName": {"__type": "Name", 
+                          "localName": "s",                          "packageCoordinate": {"__type": "PackageCoordinate", "project": "stdlib", "packageSteps": []},
+                          "shortenedName": "println(str).s"
+}
+},                      {"__type": "ConstantStr", "value": "\n"}
+]
+}]
+},
+              {"__type": "Discard", 
+                "sourceExpr": {"__type": "Unstackify", 
+                  "local": {"__type": "Local", 
+                    "id": {"__type": "VariableId", 
+                      "number": 1,                      "height": 1,
+                      "optName": {"__type": "Some", 
+                        "value": {"__type": "Name", 
+                          "localName": "s",                          "packageCoordinate": {"__type": "PackageCoordinate", "project": "stdlib", "packageSteps": []},
+                          "shortenedName": "println(str).s"
+}}
+},                    "variability": {"__type": "Final"},
+                    "type": {"__type": "Ref", 
+                      "ownership": {"__type": "MutableShare"},                      "location": {"__type": "Yonder"},
+                      "kind": {"__type": "Str"}
+}
+}},                "sourceResultType": {"__type": "Ref", 
+                  "ownership": {"__type": "MutableShare"},                  "location": {"__type": "Yonder"},
+                  "kind": {"__type": "Str"}
+}
+},
+              {"__type": "ConstantVoid"}
+]},          "sourceType": {"__type": "Ref", 
+            "ownership": {"__type": "MutableShare"},            "location": {"__type": "Inline"},
+            "kind": {"__type": "Void"}
+}
+},        "innerType": {"__type": "Ref", 
+          "ownership": {"__type": "MutableShare"},          "location": {"__type": "Inline"},
+          "kind": {"__type": "Never"}
+}
+}
+}],
+  "staticSizedArrays": [],
+  "runtimeSizedArrays": [],
+  "exportNameToFunction": [],
+  "exportNameToKind": [],
+  "prototypeToExtern": [],
+  "kindToExtern": []
+}
